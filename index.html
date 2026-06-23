@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr Englishiano's Dictionary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔥 Splash -->
+<div id="splash">
+  <img src="splash.jpg" alt="splash">
+</div>
+
+<header>
+  <h1>📖 Mr Englishiano's Dictionary</h1>
+  <p class="author">By: Mr Ahmed Masaoud</p>
+  <p class="phone">📞 01205493598</p>
+</header>
+
+<!-- 📖 Reading Only -->
+<div class="reading-box">
+
+  <h2>📖 Reading Passage</h2>
+
+  <!-- 📷 صورة القطعة -->
+  <img src="passage.jpg" class="passage-img">
+
+  <!-- 🧠 النص المخفي -->
+  <div id="reading-text">
+
+    <p class="sentence">My name is Ahmed. I live with my parents in Cairo.</p>
+    <p class="sentence">My father is a doctor and he works in a hospital.</p>
+    <p class="sentence">My mother is a teacher and she works in a school.</p>
+    <p class="sentence">I have one brother and one sister. We are a happy family.</p>
+    <p class="sentence">Every day, I wake up in the morning at six o’clock.</p>
+    <p class="sentence">I go to school at 7:30. I study many subjects and I like English.</p>
+    <p class="sentence">In my family, I have a grandfather and a grandmother.</p>
+    <p class="sentence">I also have an uncle, an aunt, and cousins.</p>
+    <p class="sentence">My maternal uncle lives near us.</p>
+    <p class="sentence">At school, I meet my friends and teachers.</p>
+    <p class="sentence">A teacher works in a school, and a doctor works in a hospital.</p>
+    <p class="sentence">I know numbers from one to one billion.</p>
+    <p class="sentence">I can also say the days of the week, the months, and the seasons.</p>
+    <p class="sentence">A day has twenty-four hours, and the week has seven days.</p>
+    <p class="sentence">I wake up in the morning, study in the afternoon, and sleep at night.</p>
+
+  </div>
+
+  <!-- 🔘 أزرار القراءة -->
+  <div class="reading-buttons">
+    <button onclick="readWithHighlight('normal')">🇺🇸 Read</button>
+    <button onclick="readWithHighlight('slow')">🐢 Slow</button>
+    <button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
